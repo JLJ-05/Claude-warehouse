@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"d:/CC\" && python -c *)",
+      "Bash(cd \"d:/CC\" && python -m doubao_vision.clipboard_ocr)",
+      "Bash(find \"d:/CC\" -maxdepth 3 -type f *)",
+      "PowerShell(Copy-Item \"$env:USERPROFILE\\\\.claude\\\\skills\\\\research-to-slides\\\\SKILL.md\" \"d:\\\\CC\\\\.claude\\\\skills\\\\research-to-slides\\\\SKILL.md\"; Copy-Item \"$env:USERPROFILE\\\\.claude\\\\skills\\\\research-to-slides\\\\scripts\\\\generate_ppt.py\" \"d:\\\\CC\\\\.claude\\\\skills\\\\research-to-slides\\\\scripts\\\\generate_ppt.py\"; Remove-Item -Recurse -Force \"$env:USERPROFILE\\\\.claude\\\\skills\\\\research-to-slides\")",
+      "Bash(python \"d:\\\\CC\\\\ielts-claude-skills\\\\shared\\\\ielts_cli.py\" memory add --content \"数字基本功不牢: teen vs ty混淆\\(14/40, 15/30, 280/290反复错\\), 纠正模式\\(先给错再纠正\\)反应慢\" --category weakness --skill listening --priority high)",
+      "WebSearch"
+    ]
+  }
+}
